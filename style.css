@@ -71,7 +71,7 @@ a:hover{
 
 .meow:hover {
     width: 23%;
-    cursor: pointer;
+    cursor: grab;
 }
 
 .toasterquote {
