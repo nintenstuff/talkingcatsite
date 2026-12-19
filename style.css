@@ -78,3 +78,11 @@ a:hover{
     width: 40%;
     margin-left: 0;
 }
+
+.HIDE {
+    color:black
+}
+
+.HIDE:hover {
+    color:black
+}
